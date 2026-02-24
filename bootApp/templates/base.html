@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}King's Lockin{% endblock %}</title>
+    <!-- Basic styling to match the image layout -->
+    <style>
+        body { font-family: sans-serif; margin: 0; color: #333; background-color: #f9f9f9; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: white; }
+        .logo { font-weight: bold; font-size: 20px; }
+        .nav-links a { margin: 0 15px; text-decoration: none; color: #666; font-size: 14px; }
+        .cta-btn { border: 1px solid #333; padding: 8px 16px; border-radius: 5px; text-decoration: none; color: #333; }
+        .hero { text-align: center; padding: 100px 20px; }
+        .hero h1 { font-size: 48px; margin-bottom: 20px; }
+        .hero p { color: #666; max-width: 600px; margin: 0 auto 40px; line-height: 1.6; }
+        .command-buttons { display: flex; justify-content: center; gap: 20px; }
+        .cmd-btn { border: 1px solid #ccc; padding: 10px 20px; border-radius: 5px; background: white; font-family: monospace; font-size: 14px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">King</div>
+        <div class="nav-links">
+            <a href="#">Technology</a>
+            <a href="#">Gallery</a>
+            <a href="#">About</a>
+            <a href="#">Documentation</a>
+        </div>
+        <div>
+            <a href="#" class="cta-btn">Precious.com</a>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}
+        <!-- index.html content will be injected here -->
+        {% endblock %}
+    </main>
+</body>
+</html>
+
